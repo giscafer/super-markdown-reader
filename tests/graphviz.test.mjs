@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import MarkdownIt from 'markdown-it'
-import MermaidPlugin from '@md-reader/markdown-it-mermaid'
+import MermaidPlugin from '../src/plugins/mermaid-block.ts'
 
 const loadGraphviz = () => import('../src/core/graphviz.ts')
 

@@ -30,7 +30,7 @@
   "host_permissions": ["*://*/*", "file://*/*"],
   "content_scripts": [
     {
-      "js": ["js/content.js"],
+      "js": ["js/mermaid.min.js", "js/content.js"],
       "css": ["css/content.css"],
       "matches": [
         "*://*/*.md",

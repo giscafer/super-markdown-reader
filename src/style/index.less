@@ -12,7 +12,7 @@ body.md-reader {
   // Automatic equation numbers for some environments.
   // Use parallel counters for HTML and MathML.
   counter-reset: katexEqnNo mmlEqnNo;
-  *:not(.mermaid *) {
+  *:not(.mermaid *):not(.md-reader__mermaid *) {
     box-sizing: border-box;
   }
 
@@ -353,7 +353,8 @@ body.md-reader {
             }
           }
         }
-        pre.md-reader__graphviz {
+        pre.md-reader__graphviz,
+        pre.md-reader__mermaid {
           overflow: auto;
           padding: 16px;
           svg {
@@ -362,7 +363,8 @@ body.md-reader {
             height: auto;
             margin: 0 auto;
           }
-          .md-reader__graphviz-error {
+          .md-reader__graphviz-error,
+          .md-reader__mermaid-error {
             margin-top: 12px;
             color: #d14343;
             white-space: pre-wrap;
