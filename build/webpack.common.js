@@ -98,6 +98,10 @@ module.exports = {
           from: resolve(__dirname, '../src/offscreen.html'),
           to: 'offscreen.html',
         },
+        {
+          from: require.resolve('mermaid/dist/mermaid.min.js'),
+          to: 'js/mermaid.min.js',
+        },
       ],
     }),
     {

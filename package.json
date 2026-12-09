@@ -56,7 +56,6 @@
     "webpack-merge": "^5.8.0"
   },
   "dependencies": {
-    "@md-reader/markdown-it-mermaid": "^0.5.1",
     "@md-reader/theme": "1.0.23-patch.1",
     "@mdit/plugin-alert": "^0.22.1",
     "@smui/button": "^4.2.0",
@@ -71,6 +70,7 @@
     "lodash.debounce": "^4.0.8",
     "lodash.throttle": "^4.1.1",
     "markdown-it": "^13.0.1",
+    "mermaid": "11.12.2",
     "markdown-it-abbr": "^1.0.4",
     "markdown-it-container": "^3.0.0",
     "markdown-it-deflist": "^2.1.0",
